@@ -3,7 +3,7 @@
     path = .gitconfig.local
 
 [core]
-	editor = nano
+	editor = nvim
 
 [init]
 	defaultBranch = main
