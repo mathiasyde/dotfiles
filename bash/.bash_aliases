@@ -6,6 +6,8 @@ alias d="docker"
 alias dc="docker compose"
 alias kn="kubernetes"
 alias tf="terraform"
+alias nf="neofetch"
+alias neofetch="fastfetch"
 
 # navigation
 alias ..="cd .."
